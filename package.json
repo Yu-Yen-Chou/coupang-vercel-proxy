@@ -1,0 +1,11 @@
+{
+  "name": "coupang-vercel-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node api/coupang.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "moment": "^2.29.4"
+  }
+}
